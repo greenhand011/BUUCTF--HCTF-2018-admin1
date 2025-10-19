@@ -1,2 +1,1 @@
-# BUUCTF--HCTF-2018-admin1
-[HCTF 2018]的源码
+# hctf_flask
